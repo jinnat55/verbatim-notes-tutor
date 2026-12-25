@@ -1,0 +1,594 @@
+{
+ "en": {
+  "dev": [
+   {
+    "q": "Where does the Calvin cycle take place?",
+    "a": true
+   },
+   {
+    "q": "Why do leaves look green?",
+    "a": true
+   },
+   {
+    "q": "What is inertia?",
+    "a": true
+   },
+   {
+    "q": "What do mitochondria do?",
+    "a": true
+   },
+   {
+    "q": "What are stomata for?",
+    "a": true
+   },
+   {
+    "q": "What is a newton?",
+    "a": true
+   },
+   {
+    "q": "What is the plant cell wall made of?",
+    "a": true
+   },
+   {
+    "q": "How does a rocket move forward?",
+    "a": true
+   },
+   {
+    "q": "What happens to water in the light-dependent reactions?",
+    "a": true
+   },
+   {
+    "q": "What does the nucleus hold?",
+    "a": true
+   },
+   {
+    "q": "How does DNA replicate during mitosis?",
+    "a": false
+   },
+   {
+    "q": "What is the capital of France?",
+    "a": false
+   },
+   {
+    "q": "Who discovered penicillin?",
+    "a": false
+   },
+   {
+    "q": "What is the speed of light?",
+    "a": false
+   },
+   {
+    "q": "How do enzymes lower activation energy?",
+    "a": false
+   },
+   {
+    "q": "What is the difference between speed and velocity?",
+    "a": false
+   },
+   {
+    "q": "Explain how vaccines work.",
+    "a": false
+   },
+   {
+    "q": "What is the function of the Golgi apparatus?",
+    "a": false
+   },
+   {
+    "q": "How is energy conserved in a collision?",
+    "a": false
+   },
+   {
+    "q": "What are the stages of meiosis?",
+    "a": false
+   },
+   {
+    "q": "What is the chemical formula of glucose?",
+    "a": false
+   },
+   {
+    "q": "How many newtons is a one kilogram weight on Earth?",
+    "a": false
+   },
+   {
+    "q": "Which organelle makes lipids in the cell?",
+    "a": false
+   },
+   {
+    "q": "What wavelength of red light does chlorophyll absorb?",
+    "a": false
+   },
+   {
+    "q": "Do mitochondria have their own DNA?",
+    "a": false
+   },
+   {
+    "q": "Why does friction produce heat?",
+    "a": false
+   },
+   {
+    "q": "Which gas leaves the leaf?",
+    "a": true
+   },
+   {
+    "q": "What stops two surfaces sliding over each other?",
+    "a": true
+   },
+   {
+    "q": "What is the unit of force?",
+    "a": true
+   }
+  ],
+  "test": [
+   {
+    "q": "Which pigment absorbs light in photosynthesis?",
+    "a": true
+   },
+   {
+    "q": "Where are ATP and NADPH produced?",
+    "a": true
+   },
+   {
+    "q": "What does Newton's third law say?",
+    "a": true
+   },
+   {
+    "q": "What is weight?",
+    "a": true
+   },
+   {
+    "q": "What do ribosomes build?",
+    "a": true
+   },
+   {
+    "q": "What does the cell membrane control?",
+    "a": true
+   },
+   {
+    "q": "What is the vacuole in plant cells for?",
+    "a": true
+   },
+   {
+    "q": "What does friction oppose?",
+    "a": true
+   },
+   {
+    "q": "What raises the rate of photosynthesis?",
+    "a": true
+   },
+   {
+    "q": "What is the second law of motion?",
+    "a": true
+   },
+   {
+    "q": "How do bacteria become resistant to antibiotics?",
+    "a": false
+   },
+   {
+    "q": "What is the boiling point of water at sea level?",
+    "a": false
+   },
+   {
+    "q": "Who wrote Hamlet?",
+    "a": false
+   },
+   {
+    "q": "How does the Krebs cycle work?",
+    "a": false
+   },
+   {
+    "q": "What is Newton's law of universal gravitation?",
+    "a": false
+   },
+   {
+    "q": "What is the role of the endoplasmic reticulum?",
+    "a": false
+   },
+   {
+    "q": "How do plants absorb water through roots?",
+    "a": false
+   },
+   {
+    "q": "What is photosynthesis efficiency in percent?",
+    "a": false
+   },
+   {
+    "q": "Why is the sky blue?",
+    "a": false
+   },
+   {
+    "q": "What is the definition of momentum?",
+    "a": false
+   },
+   {
+    "q": "What is the chemical formula of the overall photosynthesis reaction?",
+    "a": false
+   },
+   {
+    "q": "How many ATP molecules does the Calvin cycle produce?",
+    "a": false
+   },
+   {
+    "q": "What is the acceleration due to gravity on Earth?",
+    "a": false
+   },
+   {
+    "q": "Do plant cells have mitochondria?",
+    "a": false
+   },
+   {
+    "q": "What is the nucleus made of?",
+    "a": false
+   },
+   {
+    "q": "Who discovered the cell?",
+    "a": false
+   },
+   {
+    "q": "Which part of a cell stores water?",
+    "a": true
+   },
+   {
+    "q": "What makes a rocket move forward?",
+    "a": true
+   },
+   {
+    "q": "Which light does the green pigment take in?",
+    "a": true
+   }
+  ],
+  "holdout": [
+   {
+    "q": "What is the green pigment in chloroplasts called?",
+    "a": true
+   },
+   {
+    "q": "Where does the Calvin cycle get its ATP from?",
+    "a": true
+   },
+   {
+    "q": "What does Newton's first law say about an object at rest?",
+    "a": true
+   },
+   {
+    "q": "What is the cell the basic unit of?",
+    "a": true
+   },
+   {
+    "q": "What controls what enters and leaves the cell?",
+    "a": true
+   },
+   {
+    "q": "Why are mitochondria called the powerhouse of the cell?",
+    "a": true
+   },
+   {
+    "q": "What is the half-life of carbon-14?",
+    "a": false
+   },
+   {
+    "q": "How do chloroplasts divide?",
+    "a": false
+   },
+   {
+    "q": "What is the SI unit of energy?",
+    "a": false
+   },
+   {
+    "q": "What is the function of lysosomes?",
+    "a": false
+   },
+   {
+    "q": "How fast does a rocket travel in orbit?",
+    "a": false
+   },
+   {
+    "q": "What color is chlorophyll b?",
+    "a": false
+   },
+   {
+    "q": "How many cells are in the human body?",
+    "a": false
+   },
+   {
+    "q": "What is terminal velocity?",
+    "a": false
+   }
+  ]
+ },
+ "bn": {
+  "dev": [
+   {
+    "q": "ক্যালভিন চক্র কোথায় ঘটে?",
+    "a": true
+   },
+   {
+    "q": "পাতা সবুজ দেখায় কেন?",
+    "a": true
+   },
+   {
+    "q": "জড়তা কী?",
+    "a": true
+   },
+   {
+    "q": "মাইটোকন্ড্রিয়া কী কাজ করে?",
+    "a": true
+   },
+   {
+    "q": "পত্ররন্ধ্র কী?",
+    "a": true
+   },
+   {
+    "q": "বলের একক কী?",
+    "a": true
+   },
+   {
+    "q": "উদ্ভিদ কোষের কোষপ্রাচীর কী দিয়ে তৈরি?",
+    "a": true
+   },
+   {
+    "q": "রকেট সামনে এগোয় কীভাবে?",
+    "a": true
+   },
+   {
+    "q": "নিউক্লিয়াসে কী থাকে?",
+    "a": true
+   },
+   {
+    "q": "ঘর্ষণ কী?",
+    "a": true
+   },
+   {
+    "q": "মাইটোসিসে ডিএনএ কীভাবে প্রতিলিপি হয়?",
+    "a": false
+   },
+   {
+    "q": "ফ্রান্সের রাজধানী কী?",
+    "a": false
+   },
+   {
+    "q": "পেনিসিলিন কে আবিষ্কার করেন?",
+    "a": false
+   },
+   {
+    "q": "আলোর বেগ কত?",
+    "a": false
+   },
+   {
+    "q": "এনজাইম কীভাবে কাজ করে?",
+    "a": false
+   },
+   {
+    "q": "গতি ও বেগের মধ্যে পার্থক্য কী?",
+    "a": false
+   },
+   {
+    "q": "টিকা কীভাবে কাজ করে?",
+    "a": false
+   },
+   {
+    "q": "গলগি বস্তুর কাজ কী?",
+    "a": false
+   },
+   {
+    "q": "সংঘর্ষে শক্তির সংরক্ষণ কীভাবে হয়?",
+    "a": false
+   },
+   {
+    "q": "মিয়োসিসের ধাপগুলো কী কী?",
+    "a": false
+   },
+   {
+    "q": "গ্লুকোজের রাসায়নিক সংকেত কী?",
+    "a": false
+   },
+   {
+    "q": "এক কেজি ভরের ওজন পৃথিবীতে কত নিউটন?",
+    "a": false
+   },
+   {
+    "q": "কোন অঙ্গাণু কোষে লিপিড তৈরি করে?",
+    "a": false
+   },
+   {
+    "q": "ক্লোরোফিল লাল আলোর কত তরঙ্গদৈর্ঘ্য শোষণ করে?",
+    "a": false
+   },
+   {
+    "q": "মাইটোকন্ড্রিয়ার কি নিজস্ব ডিএনএ আছে?",
+    "a": false
+   },
+   {
+    "q": "ঘর্ষণে তাপ তৈরি হয় কেন?",
+    "a": false
+   },
+   {
+    "q": "কোন গ্যাস পাতা থেকে বের হয়?",
+    "a": true
+   },
+   {
+    "q": "কোন বল দুটি তলের পিছলে যাওয়াকে বাধা দেয়?",
+    "a": true
+   },
+   {
+    "q": "বলের পরিমাপের একক কী?",
+    "a": true
+   }
+  ],
+  "test": [
+   {
+    "q": "ক্লোরোফিল কোন আলো শোষণ করে?",
+    "a": true
+   },
+   {
+    "q": "এটিপি ও এনএডিপিএইচ কোথায় তৈরি হয়?",
+    "a": true
+   },
+   {
+    "q": "নিউটনের তৃতীয় সূত্র কী বলে?",
+    "a": true
+   },
+   {
+    "q": "ওজন কাকে বলে?",
+    "a": true
+   },
+   {
+    "q": "রাইবোসোম কী তৈরি করে?",
+    "a": true
+   },
+   {
+    "q": "কোষঝিল্লি কী নিয়ন্ত্রণ করে?",
+    "a": true
+   },
+   {
+    "q": "কোষগহ্বরের কাজ কী?",
+    "a": true
+   },
+   {
+    "q": "নিউটনের দ্বিতীয় সূত্র কী?",
+    "a": true
+   },
+   {
+    "q": "অক্সিজেন কীভাবে বের হয়?",
+    "a": true
+   },
+   {
+    "q": "জীবনের মৌলিক একক কী?",
+    "a": true
+   },
+   {
+    "q": "ব্যাকটেরিয়া কীভাবে অ্যান্টিবায়োটিক প্রতিরোধী হয়?",
+    "a": false
+   },
+   {
+    "q": "পানির স্ফুটনাঙ্ক কত?",
+    "a": false
+   },
+   {
+    "q": "হ্যামলেট কে লিখেছেন?",
+    "a": false
+   },
+   {
+    "q": "ক্রেবস চক্র কীভাবে কাজ করে?",
+    "a": false
+   },
+   {
+    "q": "মহাকর্ষ সূত্র কী?",
+    "a": false
+   },
+   {
+    "q": "এন্ডোপ্লাজমিক রেটিকুলামের কাজ কী?",
+    "a": false
+   },
+   {
+    "q": "উদ্ভিদ শিকড় দিয়ে পানি কীভাবে শোষণ করে?",
+    "a": false
+   },
+   {
+    "q": "আকাশ নীল কেন?",
+    "a": false
+   },
+   {
+    "q": "ভরবেগ কাকে বলে?",
+    "a": false
+   },
+   {
+    "q": "মানুষের হৃদপিণ্ডে কয়টি প্রকোষ্ঠ থাকে?",
+    "a": false
+   },
+   {
+    "q": "সালোকসংশ্লেষণ বিক্রিয়ার রাসায়নিক সমীকরণ কী?",
+    "a": false
+   },
+   {
+    "q": "ক্যালভিন চক্র কয়টি এটিপি তৈরি করে?",
+    "a": false
+   },
+   {
+    "q": "পৃথিবীতে অভিকর্ষজ ত্বরণ কত?",
+    "a": false
+   },
+   {
+    "q": "উদ্ভিদ কোষে কি মাইটোকন্ড্রিয়া থাকে?",
+    "a": false
+   },
+   {
+    "q": "নিউক্লিয়াস কী দিয়ে তৈরি?",
+    "a": false
+   },
+   {
+    "q": "কোষ কে আবিষ্কার করেন?",
+    "a": false
+   },
+   {
+    "q": "কোষের কোন অংশে পানি জমা থাকে?",
+    "a": true
+   },
+   {
+    "q": "কীসের কারণে রকেট সামনে যায়?",
+    "a": true
+   },
+   {
+    "q": "সবুজ রঞ্জক কোন আলো গ্রহণ করে?",
+    "a": true
+   }
+  ],
+  "holdout": [
+   {
+    "q": "কোষঝিল্লির কাজ কী?",
+    "a": true
+   },
+   {
+    "q": "রাইবোসোম কীভাবে প্রোটিন তৈরি করে?",
+    "a": true
+   },
+   {
+    "q": "নিউটনের প্রথম সূত্র কী?",
+    "a": true
+   },
+   {
+    "q": "ওজন ও ভরের মধ্যে কোনটি স্থানভেদে বদলায়?",
+    "a": true
+   },
+   {
+    "q": "ক্লোরোফিল কোথায় থাকে?",
+    "a": true
+   },
+   {
+    "q": "থাইলাকয়েড ঝিল্লিতে কী ঘটে?",
+    "a": true
+   },
+   {
+    "q": "কার্বন-১৪ এর অর্ধায়ু কত?",
+    "a": false
+   },
+   {
+    "q": "ক্লোরোপ্লাস্ট কীভাবে বিভাজিত হয়?",
+    "a": false
+   },
+   {
+    "q": "শক্তির এসআই একক কী?",
+    "a": false
+   },
+   {
+    "q": "লাইসোসোমের কাজ কী?",
+    "a": false
+   },
+   {
+    "q": "কক্ষপথে রকেটের গতি কত?",
+    "a": false
+   },
+   {
+    "q": "ক্লোরোফিল বি-এর রং কী?",
+    "a": false
+   },
+   {
+    "q": "মানুষের শরীরে কতটি কোষ আছে?",
+    "a": false
+   },
+   {
+    "q": "প্রান্তীয় বেগ কী?",
+    "a": false
+   }
+  ]
+ }
+}

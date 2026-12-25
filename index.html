@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verbatim: a study AI that cannot write for you</title>
+<meta name="description" content="Paste your notes. Ask, teach back, and review. Verbatim only quotes your own notes and says 'not in your notes' otherwise. Offline, English and Bangla.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%2310222b%27/%3E%3Crect x=%274%27 y=%2716%27 width=%2724%27 height=%279%27 fill=%27%23fff200%27/%3E%3Ctext x=%279%27 y=%2723%27 font-size=%2719%27 font-weight=%27800%27 fill=%27%2310222b%27%3EV%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="stage" aria-hidden="true"><div class="sheet s1"><i></i><i></i><i></i><b></b></div><div class="sheet s2"><i></i><i></i><b></b><i></i></div><div class="sheet s3"><i></i><b></b><i></i><i></i></div></div>
+<header><div class="logo"><span class="hl">Verbatim</span></div><nav id="tabs" role="tablist">
+<button role="tab" data-t="notes" aria-selected="true">Notes</button><button role="tab" data-t="ask">Ask</button><button role="tab" data-t="teach">Teach back</button><button role="tab" data-t="review">Review</button><button role="tab" data-t="gate">Gate report</button></nav></header>
+<main>
+<section id="notes" class="pane">
+ <h1>A study AI that <span class="hl">cannot write for you</span></h1>
+ <p class="lead">Paste your own notes. Verbatim never invents an answer: it quotes your notes word for word, or says <b>not in your notes</b>. It runs fully offline in your browser. English and Bangla.</p>
+ <div class="row"><button class="cta" data-sample="en">Load English sample</button><button class="cta alt" data-sample="bn">বাংলা নমুনা লোড করুন</button><label class="ghost">Open .txt / .md<input id="file" type="file" accept=".txt,.md,text/plain,text/markdown" hidden></label></div>
+ <textarea id="raw" spellcheck="false" placeholder="# Topic&#10;Paste notes here. Use a # heading for each topic."></textarea>
+ <div class="row"><button class="cta" id="save">Use these notes</button><span id="stat" class="note"></span></div>
+ <p class="note">Notes stay in this tab (and your browser's local storage). Nothing is uploaded.</p>
+</section>
+<section id="ask" class="pane" hidden>
+ <h2>Ask your notes</h2>
+ <div class="row"><input id="q" placeholder="Ask a question about your notes" autocomplete="off"><button class="cta" id="askgo">Ask</button></div>
+ <label class="note"><input type="checkbox" id="smart" style="width:auto"> Smart match: on-device AI embeddings (one-time ~120 MB download, then offline). Off by default.</label> <span id="sprog" class="note"></span>
+ <div id="ans" class="card" role="status"></div>
+ <p class="note">Answers are quotes of 1–2 sentences from your notes, highlighted. If your notes do not cover it well enough, Verbatim refuses on purpose. Threshold: <b id="thr">0.65</b> (see Gate report).</p>
+</section>
+<section id="teach" class="pane" hidden>
+ <h2>Teach it back</h2>
+ <p class="lead">Explain a topic in your own words, without looking. Verbatim checks which sentences of your notes your explanation covered and shows you what you missed, verbatim.</p>
+ <div class="row"><select id="sec"></select></div>
+ <textarea id="mine" placeholder="Explain it in your own words..."></textarea>
+ <div class="row"><button class="cta" id="tbgo">Check my explanation</button></div>
+ <div id="tbres" class="card" role="status"></div>
+</section>
+<section id="review" class="pane" hidden>
+ <h2>Review</h2>
+ <p class="lead">Fill-in-the-blank cards cut from your notes, scheduled with spaced repetition.</p>
+ <div id="rev" class="card"></div>
+</section>
+<section id="gate" class="pane" hidden>
+ <h2>Gate report: does it refuse when it should?</h2>
+ <p class="lead">The Ask gate was measured on author-written questions about the two sample notes (English and Bangla). <b>Answer precision</b>: of the questions it answered, how many were really covered. <b>Answer recall</b>: of the covered questions, how many it answered.</p>
+ <div id="gtab"></div>
+ <div class="row"><button class="ghost" id="sgo">Run smart-match evaluation (needs Smart match on)</button></div><div id="stab"></div>
+ <p class="note" id="gnote"></p>
+</section>
+</main>
+<footer>Verbatim · MIT · by default no AI model runs: retrieval is plain term-matching, so it cannot write answers. Optional on-device Smart match is off unless you tick it. <a href="https://github.com/jinnat55/verbatim-notes-tutor">Source</a></footer>
+<script type="module" src="app.js"></script>
+</body></html>
