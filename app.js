@@ -9,7 +9,7 @@ function hilite(text, terms){
 }
 import { tokens } from './core.mjs';
 import { loadEmbedder, askSmart, semSim, combine } from './smart.mjs';
-let embed = null; let S_SEM = 0.85;
+let embed = null; let S_SEM = 0.90;
 const stemOf = (w) => tokens(w)[0];
 function setNotes(raw){
   notes = parseNotes(raw); cards = makeCards(notes);

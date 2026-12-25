@@ -27,7 +27,7 @@ export async function semSim(notes, question, embed){
 }
 // Lexical gate first; the embedding can rescue paraphrases ("gas" vs "oxygen") but only when some key term overlaps.
 export function combine(notes, question, lex, sem, opts = {}){
-  const S = opts.semThreshold ?? 0.85, minCov = opts.minCov ?? 0.2;
+  const S = opts.semThreshold ?? 0.90, minCov = opts.minCov ?? 0.2;
   if (lex.answerable) return { ...lex, via: 'words', sim: sem.sim };
   if (sem.sim >= S && lex.coverage >= minCov) return { answerable: true, coverage: lex.coverage, sim: sem.sim, via: 'ai', q: lex.q, matched: lex.matched, hits: [{ ...notes.sents[sem.j], j: sem.j }] };
   return { ...lex, via: 'refuse', sim: sem.sim };

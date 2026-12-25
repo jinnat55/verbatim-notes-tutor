@@ -14,7 +14,16 @@ Paste your own notes. Verbatim never invents an answer: it **quotes your notes w
 Unicode tokenizer (English + Bangla), light stemming, stopword lists, IDF weighting over the sentences of your notes. A question is answered only if the best 1-2 sentence window covers at least 65% of its (IDF-weighted) key terms. Terms missing from the notes lower coverage, which pushes toward refusal. No text is ever generated.
 
 ## Optional "Smart match" (on-device AI, off by default)
-Tick the box to load `Xenova/multilingual-e5-small` through Transformers.js (about 120 MB, one-time, cached by your browser). It can rescue paraphrased questions the word matcher misses (e.g. "gas" vs "oxygen"), combined with a minimum lexical overlap. It still only returns a quote from your notes; it never writes text. The in-app evaluation button measures it on the dev/holdout sets.
+Tick the box to load `Xenova/multilingual-e5-small` through Transformers.js (about 120 MB, one-time, cached by your browser). It can rescue paraphrased questions the word matcher misses (e.g. "gas" vs "oxygen"), combined with a minimum lexical overlap. It still only returns a quote from your notes; it never writes text. Measured in a real browser on the live page (cosine threshold S, combined with the word gate):
+
+| Mode | Dev: answered / false answers (of 26 covered, 32 not covered) | Holdout: answered / false answers (of 12 covered, 16 not covered) |
+|---|---|---|
+| Words only | 20 / 1 | 11 / 0 |
+| Smart match, S = 0.90 (default) | 21 / 1 | 11 / 0 |
+| Smart match, S = 0.86 | 22 / 5 | 11 / 3 |
+| Smart match, S = 0.80 | 26 / 16 | 12 / 9 |
+
+Honest reading: with this small model the gain is marginal (one extra correct answer on dev, none on holdout). Lowering the threshold finds more paraphrases but starts giving false answers, so the default is the strict 0.90. Smart match is therefore a cautious optional extra, not the core of the tool.
 
 ## Measured results (Ask gate, lexical mode, T = 0.65)
 Run `node eval.mjs final 0.65` to reproduce.
